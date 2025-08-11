@@ -1,0 +1,71 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  background-color: #f8f0e3; /* Set light skin color background for the entire page */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Fix modal styles for all React Modal instances */
+.ReactModal__Content {
+  border-radius: 16px !important;
+  padding: 20px !important;
+  width: 100% !important;
+  max-width: 420px !important;
+  font-family: 'Inter', sans-serif !important;
+}
+
+/* ReactModal creates extra divs - make sure they don't override our styles */
+.ReactModal__Overlay {
+  z-index: 1000;
+}
+
+/* Style for modal overlays */
+.ReactModal__Overlay {
+  background-color: rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Style for form elements within modals */
+.ReactModal__Content form {
+  padding: 20px !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 16px !important;
+}
+
+.ReactModal__Content input,
+.ReactModal__Content textarea {
+  font-family: 'Inter', sans-serif !important;
+  font-size: 16px !important;
+  padding: 8px 12px !important;
+  border-radius: 8px !important;
+}
+
+.ReactModal__Content label {
+  font-family: 'Inter', sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+}
+
+.ReactModal__Content button {
+  font-family: 'Inter', sans-serif !important;
+  font-size: 16px !important;
+}
+
+.ReactModal__Content h3 {
+  font-family: 'Inter', sans-serif !important;
+  font-size: 22px !important;
+  margin-top: 10px !important;
+}
+
+
